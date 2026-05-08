@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Satge 1: Build'
+                echo 'Stage 1: Build'
                 echo 'Task: Compiling and packaging the code using Maven.'
                 echo 'Tool: Maven'
             }
